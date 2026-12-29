@@ -5,7 +5,7 @@ import {
   type Editor,
   type EditorOptions,
   type ItemSnapshot,
-} from "@wisp/canvas-core";
+} from "@veyra/canvas-core";
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { reactAdapter } from "./adapter.js";
 import { useEditorOr } from "./context.js";

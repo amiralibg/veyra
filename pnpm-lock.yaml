@@ -228,10 +228,10 @@ importers:
       '@fontsource-variable/caveat':
         specifier: ^6.0.1
         version: 6.0.1
-      '@wisp/canvas-core':
+      '@veyra/canvas-core':
         specifier: workspace:*
         version: link:../../packages/canvas-core
-      '@wisp/canvas-react':
+      '@veyra/canvas-react':
         specifier: workspace:*
         version: link:../../packages/canvas-react
       react:
@@ -308,7 +308,7 @@ importers:
       '@types/react-dom':
         specifier: 'catalog:'
         version: 19.3.0(@types/react@19.3.4)
-      '@wisp/canvas-core':
+      '@veyra/canvas-core':
         specifier: workspace:*
         version: link:../canvas-core
       jsdom:

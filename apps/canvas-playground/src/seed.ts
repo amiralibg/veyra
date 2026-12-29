@@ -1,4 +1,4 @@
-import { inkFromPoints, type Editor, type InkPoint } from "@wisp/canvas-core";
+import { inkFromPoints, type Editor, type InkPoint } from "@veyra/canvas-core";
 
 /** Small deterministic PRNG so every run seeds the same board. */
 function mulberry32(seed: number): () => number {

@@ -1,9 +1,9 @@
 # Canvas playground
 
-A bare page for `@wisp/canvas-core` and `@wisp/canvas-react`: two item types (text notes and boxes), ink, the core tools, and a stats line. It is also where the engine's performance suite runs.
+A bare page for `@veyra/canvas-core` and `@veyra/canvas-react`: two item types (text notes and boxes), ink, the core tools, and a stats line. It is also where the engine's performance suite runs.
 
 ```sh
-pnpm --filter @wisp/canvas-playground dev     # http://localhost:5180
+pnpm --filter @veyra/canvas-playground dev     # http://localhost:5180
 ```
 
 | URL                          | What you get                               |
@@ -18,9 +18,9 @@ Keys: `V` select, `D` draw, `E` erase, `H` pan, `F` fit. Shift+drag draws from a
 ## Performance suite
 
 ```sh
-pnpm --filter @wisp/canvas-playground perf          # compare with the baseline
-pnpm --filter @wisp/canvas-playground perf:update   # write a new baseline for this machine
-PERF_BUDGETS=1 pnpm --filter @wisp/canvas-playground perf   # also check absolute budgets
+pnpm --filter @veyra/canvas-playground perf          # compare with the baseline
+pnpm --filter @veyra/canvas-playground perf:update   # write a new baseline for this machine
+PERF_BUDGETS=1 pnpm --filter @veyra/canvas-playground perf   # also check absolute budgets
 ```
 
 It measures, on a production build in Chromium:

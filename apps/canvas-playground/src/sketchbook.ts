@@ -1,4 +1,4 @@
-import { inkFromPoints, type Editor } from "@wisp/canvas-core";
+import { inkFromPoints, type Editor } from "@veyra/canvas-core";
 
 /** All the marks on the opening board are editable canvas items. */
 export function sketchbook(editor: Editor) {

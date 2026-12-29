@@ -119,7 +119,7 @@ export function anyObject<D extends object>(): Validator<D> {
   return {
     "~standard": {
       version: 1,
-      vendor: "wisp",
+      vendor: "veyra",
       validate: (value) =>
         typeof value === "object" && value !== null
           ? { value: value as D }

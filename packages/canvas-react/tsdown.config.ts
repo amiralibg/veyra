@@ -5,5 +5,5 @@ export default defineConfig({
   format: "esm",
   dts: true,
   platform: "browser",
-  external: ["react", "react-dom", "react/jsx-runtime", "@wisp/canvas-core", "yjs"],
+  external: ["react", "react-dom", "react/jsx-runtime", "@veyra/canvas-core", "yjs"],
 });

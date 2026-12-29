@@ -1,7 +1,7 @@
 {
-  "name": "@wisp/canvas-react",
+  "name": "@veyra/canvas-react",
   "version": "0.1.0",
-  "description": "React bindings for @wisp/canvas-core.",
+  "description": "React bindings for @veyra/canvas-core.",
   "license": "MIT",
   "private": true,
   "type": "module",
@@ -32,7 +32,7 @@
     "test": "vitest run"
   },
   "peerDependencies": {
-    "@wisp/canvas-core": "workspace:*",
+    "@veyra/canvas-core": "workspace:*",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
@@ -40,7 +40,7 @@
     "@testing-library/react": "catalog:",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
-    "@wisp/canvas-core": "workspace:*",
+    "@veyra/canvas-core": "workspace:*",
     "jsdom": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:",

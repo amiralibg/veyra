@@ -1,6 +1,6 @@
 /**
  * @packageDocumentation
- * React bindings for @wisp/canvas-core. See README.md.
+ * React bindings for @veyra/canvas-core. See README.md.
  */
 export { Canvas, EditorProvider } from "./Canvas.js";
 export type { CanvasProps } from "./Canvas.js";

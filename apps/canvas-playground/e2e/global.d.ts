@@ -1,5 +1,5 @@
-import type { Editor } from "@wisp/canvas-core";
-import type { AwarenessApi } from "@wisp/canvas-core/awareness";
+import type { Editor } from "@veyra/canvas-core";
+import type { AwarenessApi } from "@veyra/canvas-core/awareness";
 
 declare global {
   interface Window {

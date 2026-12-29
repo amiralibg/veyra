@@ -3,10 +3,10 @@
  * Awareness: an opt-in layout plugin that keeps items from landing on each other. When this
  * client changes an item (drops it, resizes it, or its content grows), siblings it now
  * overlaps are pushed out of the way, and the containers around it grow to hold the result.
- * Import it from `@wisp/canvas-core/awareness`; apps that don't use it don't ship it.
+ * Import it from `@veyra/canvas-core/awareness`; apps that don't use it don't ship it.
  *
  * @example
- * import { awareness } from "@wisp/canvas-core/awareness";
+ * import { awareness } from "@veyra/canvas-core/awareness";
  * const editor = createEditor({
  *   types,
  *   plugins: [awareness({ container: (it) => it.type === "frame", gap: 24 })],

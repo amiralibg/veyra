@@ -1,4 +1,4 @@
-import type { Editor } from "@wisp/canvas-core";
+import type { Editor } from "@veyra/canvas-core";
 import {
   memo,
   useLayoutEffect,

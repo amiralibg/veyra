@@ -1,5 +1,5 @@
-import { anyObject, defineItemType } from "@wisp/canvas-core";
-import type { ItemComponent } from "@wisp/canvas-react";
+import { anyObject, defineItemType } from "@veyra/canvas-core";
+import type { ItemComponent } from "@veyra/canvas-react";
 
 export interface NoteData {
   text: string;

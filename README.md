@@ -1,4 +1,4 @@
-# Inkwake
+# Veyra
 
 An infinite sketchbook for handwritten notes and freehand ink. Pan, zoom, draw and rearrange ideas. The example board stays in your browser using IndexedDB.
 
@@ -12,6 +12,6 @@ Use Node.js 26 and pnpm 12. Run `pnpm install --frozen-lockfile`, then `pnpm dev
 - [React bindings](packages/canvas-react) render your own item types on the canvas.
 - [Playground](apps/canvas-playground) provides editable examples, handwritten typography and a performance suite.
 
-The packages retain their original workspace names for compatibility. Use them locally within the workspace. Run `pnpm typecheck`, `pnpm test` and `pnpm build` to check changes.
+Use `@veyra/canvas-core` and `@veyra/canvas-react` locally within the workspace. Run `pnpm typecheck`, `pnpm test` and `pnpm build` to check changes.
 
 MIT licensed. The playground uses Caveat via Fontsource under the SIL Open Font License.

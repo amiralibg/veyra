@@ -1,5 +1,5 @@
 import { act, render } from "@testing-library/react";
-import { anyObject, createEditor, defineItemType, type Editor } from "@wisp/canvas-core";
+import { anyObject, createEditor, defineItemType, type Editor } from "@veyra/canvas-core";
 import { Profiler, useState } from "react";
 import { afterEach, describe, expect, it } from "vitest";
 import {

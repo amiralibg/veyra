@@ -3,8 +3,8 @@ import {
   localStorageCameraStore,
   type Editor,
   type Persistence,
-} from "@wisp/canvas-core";
-import { Canvas, reactAdapter, useHistory, useTool } from "@wisp/canvas-react";
+} from "@veyra/canvas-core";
+import { Canvas, reactAdapter, useHistory, useTool } from "@veyra/canvas-react";
 import { Profiler, StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { IndexeddbPersistence } from "y-indexeddb";
@@ -14,7 +14,7 @@ import { sketchbook } from "./sketchbook.js";
 import { seed } from "./seed.js";
 import "./styles.css";
 import { boxType, noteType, type BoxData } from "./types.js";
-import { awareness, awarenessOf, type AwarenessApi } from "@wisp/canvas-core/awareness";
+import { awareness, awarenessOf, type AwarenessApi } from "@veyra/canvas-core/awareness";
 
 /**
  * Query parameters:
@@ -27,7 +27,12 @@ const params = new URLSearchParams(location.search);
 const stress = Number(params.get("stress") ?? 0);
 const strokes = Number(params.get("strokes") ?? 0);
 const demo = !stress && !strokes;
-const dbName = params.get("db") ?? (demo ? "inkwake" : null);
+// Keep existing local boards and their saved camera on the original database.
+async function defaultBoard() {
+  const databases = await indexedDB.databases?.().catch(() => []);
+  return databases?.some((db) => db.name === "playground:inkwake") ? "inkwake" : "veyra";
+}
+const dbName = params.get("db") ?? (demo ? await defaultBoard() : null);
 const aware = params.get("aware") === "1";
 
 const perf = { commits: 0, ready: false };
@@ -148,7 +153,7 @@ function App() {
       <Canvas editor={editor} label="Playground canvas" className="canvas">
         {demo && (
           <header>
-            <strong>Inkwake</strong>
+            <strong>Veyra</strong>
             <span>Double-click a note to edit</span>
           </header>
         )}

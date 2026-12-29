@@ -1,8 +1,8 @@
-# @wisp/canvas-core
+# @veyra/canvas-core
 
 A framework-agnostic infinite canvas engine on [Yjs](https://yjs.dev). It draws your item types on a pan-and-zoom surface, with ink, selection, undo and a clipboard, and keeps the document in a `Y.Doc` so persistence and sync come from the Yjs ecosystem.
 
-Part of [Inkwake](../../README.md), MIT licensed. The workspace package names are retained for existing consumers.
+Part of [Veyra](../../README.md), MIT licensed.
 
 ## Install
 
@@ -13,7 +13,7 @@ Runtime dependencies: `yjs`, `perfect-freehand`, `rbush`. Core plus the React bi
 ## Use
 
 ```ts
-import { anyObject, createEditor, defineItemType, type DomRender } from "@wisp/canvas-core";
+import { anyObject, createEditor, defineItemType, type DomRender } from "@veyra/canvas-core";
 
 const note = defineItemType<{ text: string }, DomRender<{ text: string }>>({
   type: "note",
@@ -30,7 +30,7 @@ editor.mount(document.getElementById("canvas")!);
 editor.createItems([{ type: "note", x: 0, y: 0, data: { text: "hello" } }]);
 ```
 
-A runnable version is in [`examples/basic.ts`](examples/basic.ts). For React, use [`@wisp/canvas-react`](../canvas-react).
+A runnable version is in [`examples/basic.ts`](examples/basic.ts). For React, use [`@veyra/canvas-react`](../canvas-react).
 
 ## What you get
 
@@ -44,7 +44,7 @@ A runnable version is in [`examples/basic.ts`](examples/basic.ts). For React, us
 | Clipboard | `editor.clipboard`: `copy`, `cut`, `paste`, `duplicate` (in-app and system)                               |
 | Commands  | `editor.commands`: `nudge`, `bringToFront`, `sendToBack`, `zoomToItem`, `fitContent`, `selectInDirection` |
 | Events    | `strokeCommit`, `itemCreate`, `itemDelete`, `hold`, `open`, `canvasClick`, `paste`, …                     |
-| Plugins   | `createEditor({ plugins })`, `editor.plugin(name)`; awareness in `@wisp/canvas-core/awareness`            |
+| Plugins   | `createEditor({ plugins })`, `editor.plugin(name)`; awareness in `@veyra/canvas-core/awareness`            |
 
 ### Document
 
@@ -80,12 +80,12 @@ Moving items snaps their edges and centres to items around the viewport and draw
 
 Opt-in behaviour lives in plugins, passed to `createEditor({ plugins: [...] })`. A plugin is `{ name, setup(editor) }`; `setup` returns `{ api, dispose? }`, and `editor.plugin(name)` returns the API. Each plugin ships in its own entry point, so apps that don't use it don't bundle it.
 
-### Awareness (`@wisp/canvas-core/awareness`)
+### Awareness (`@veyra/canvas-core/awareness`)
 
 Keeps items from landing on each other. When this client changes an item (drops it, resizes it, or its content grows and is re-measured), siblings it now overlaps are pushed out of the way and the containers around it grow to hold the result.
 
 ```ts
-import { awareness, awarenessOf } from "@wisp/canvas-core/awareness";
+import { awareness, awarenessOf } from "@veyra/canvas-core/awareness";
 
 const editor = createEditor({
   types,
@@ -118,8 +118,8 @@ The surface is `role="application"` with `aria-roledescription="canvas"`. Items 
 ## Develop
 
 ```sh
-pnpm --filter @wisp/canvas-core test
-pnpm --filter @wisp/canvas-core build   # tsdown → dist/ (ESM + .d.ts)
+pnpm --filter @veyra/canvas-core test
+pnpm --filter @veyra/canvas-core build   # tsdown → dist/ (ESM + .d.ts)
 ```
 
 Performance is measured by the playground's Playwright suite (`apps/canvas-playground`).

@@ -1,5 +1,5 @@
-import type { AnyItemType, Editor, ItemSnapshot, Lod, RenderAdapter } from "@wisp/canvas-core";
-import { renderFor } from "@wisp/canvas-core";
+import type { AnyItemType, Editor, ItemSnapshot, Lod, RenderAdapter } from "@veyra/canvas-core";
+import { renderFor } from "@veyra/canvas-core";
 import type { ComponentType } from "react";
 
 /** Props every React item component receives. */

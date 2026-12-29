@@ -1,5 +1,5 @@
 {
-  "name": "@wisp/canvas-core",
+  "name": "@veyra/canvas-core",
   "version": "0.1.0",
   "description": "A fast, framework-agnostic infinite canvas engine on Yjs.",
   "license": "MIT",

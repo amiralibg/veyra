@@ -1,12 +1,12 @@
-# @wisp/canvas-react
+# @veyra/canvas-react
 
-React bindings for [`@wisp/canvas-core`](../canvas-core). Item types render React components; panning and zooming never re-render React, because the engine moves one transformed layer and mounts items through portals in per-frame batches.
+React bindings for [`@veyra/canvas-core`](../canvas-core). Item types render React components; panning and zooming never re-render React, because the engine moves one transformed layer and mounts items through portals in per-frame batches.
 
 ## Use
 
 ```tsx
-import { anyObject, defineItemType } from "@wisp/canvas-core";
-import { Canvas, useCanvasEditor, useSelection, type ItemComponent } from "@wisp/canvas-react";
+import { anyObject, defineItemType } from "@veyra/canvas-core";
+import { Canvas, useCanvasEditor, useSelection, type ItemComponent } from "@veyra/canvas-react";
 
 const NoteView: ItemComponent<{ text: string }> = ({ item, lod }) =>
   lod === "full" ? <p>{item.data.text}</p> : <b>{item.data.text.slice(0, 20)}</b>;
