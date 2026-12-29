@@ -1,0 +1,62 @@
+{
+  "name": "@wisp/canvas-core",
+  "version": "0.1.0",
+  "description": "A fast, framework-agnostic infinite canvas engine on Yjs.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./headless": {
+      "types": "./src/headless.ts",
+      "default": "./src/headless.ts"
+    },
+    "./awareness": {
+      "types": "./src/awareness.ts",
+      "default": "./src/awareness.ts"
+    }
+  },
+  "publishConfig": {
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "./headless": {
+        "types": "./dist/headless.d.ts",
+        "default": "./dist/headless.js"
+      },
+      "./awareness": {
+        "types": "./dist/awareness.d.ts",
+        "default": "./dist/awareness.js"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "perfect-freehand": "catalog:",
+    "rbush": "catalog:",
+    "yjs": "catalog:"
+  },
+  "devDependencies": {
+    "@types/rbush": "catalog:",
+    "jsdom": "catalog:",
+    "tsdown": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}

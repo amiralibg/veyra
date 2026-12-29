@@ -1,0 +1,12 @@
+{
+  "name": "inkwake",
+  "private": true,
+  "packageManager": "pnpm@12.10.0",
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --filter @wisp/canvas-playground dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck"
+  }
+}
